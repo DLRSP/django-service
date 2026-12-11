@@ -8,9 +8,9 @@ asgiref==3.12.1 \
     --hash=sha256:59dcb51c272ad209d59bed5708a64a333083e86017d7fcdd67498eeab7784340 \
     --hash=sha256:fe386d1c2bff7259ea95929266d12a8cf9a8b5a1c2598402967d8792e7a7c094
     # via django
-django==5.2.18 \
-    --hash=sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d \
-    --hash=sha256:92ed81d500be6408ecd704d7bd1366c534f30427bffcc63c5fefb129561aec7c
+django==5.2.20 \
+    --hash=sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57 \
+    --hash=sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0
     # via
     #   -r requirements/runtime.in
     #   django-filer
@@ -27,21 +27,21 @@ django-filer==3.6.0 \
     --hash=sha256:455ad0abfc16772e547f67f2c97e9efd2257e2686fd8526cefd499b862527304 \
     --hash=sha256:b441e081f0f5688d234815bd0421a1bafa10217eac31bdfe7c3ef3b092430bb3
     # via -r requirements/runtime.in
-django-filer-optimizer==0.4.26 \
-    --hash=sha256:722cba6be4e08f16502b095153bd33d134ce60439597507985bea1bf21d17d69 \
-    --hash=sha256:f681ef1e60f4117eed2e060ebda46f081e37750e1ff86e49c69a9596f4e97800
+django-filer-optimizer==0.4.28 \
+    --hash=sha256:2dcdbc4b6f7b5bb98b2f12328bac081a873c5af14709e0124361a67e4809ac93 \
+    --hash=sha256:9074dcf2974d63989046884d390444b85327b1d76b51623a4138d5249faa40be
     # via -r requirements/runtime.in
-django-hashtag==0.4.8 \
-    --hash=sha256:2b9246950c088d3d402205cd66b92b57f777fedb4760a6eaf51503eba8314169 \
-    --hash=sha256:7b85d2709ea61fda69bc45444c3b1746c2274cb18fefd406ff3873be07062db3
+django-hashtag==0.4.10 \
+    --hash=sha256:3558ff4d65c19cb22c3c61a1cb42dec1445aab7da21064e5fe0eb4613a4eaf41 \
+    --hash=sha256:7e64aaea7e747a26e0d47692fffedbc94108dca378413789a6ee031fcb7d75f2
     # via -r requirements/runtime.in
-django-js-asset==5.0.0 \
-    --hash=sha256:06ce0ab4746575ac62e3b91f1a6a5457e8bec8adbce44eb831074bf80d67ab40 \
-    --hash=sha256:d8de7e074dc8fa87e9354e642c0d78238f8967752a4617c2a2b9df752a86f5bf
+django-js-asset==6.0a1 \
+    --hash=sha256:2c94abf8eccc81424e31e5916258cbd28ef2a52f63692e32a2b63ce70318a4be \
+    --hash=sha256:91ee4866ea6d33fd724a678bc73a07ea676c85ed26a2bf73632fa0c67fbc2c24
     # via django-prose-editor
-django-model-mixin==0.3.14 \
-    --hash=sha256:148461ac2cecca3dc82a0277436879745c9b6f46b5d95bce66f4b998c740eb3b \
-    --hash=sha256:4ec259a815bb8f90fab0b29103aabee4de782918ef5cad8cd60fc56c88681c53
+django-model-mixin==0.3.16 \
+    --hash=sha256:4e2a283ec9c997ccd4004b8d5ab3e460abbc55c44f91752dada2ca620ae6daee \
+    --hash=sha256:d3002cfd106d2ceb204ec6eff458cdb8394f3c1e604979f9ec70c85a2d28cffd
     # via -r requirements/runtime.in
 django-modeltranslation==0.20.6 \
     --hash=sha256:29eb584f017206a0bea5e2a44ae5da514ad6ebf1e43536ff7fed7df67b795b0c \
@@ -55,13 +55,13 @@ django-polymorphic==4.11.7 \
     --hash=sha256:23ee903f79b9c4ebd36fee952f955d80c3d51f3eee9fa23639c4bafe3be616a2 \
     --hash=sha256:9d616e9e2870efd62a5ee387294830c80935a31786e50da137bd76668dd5437d
     # via django-filer
-django-prose-editor==0.28.0 \
-    --hash=sha256:06ebf65ce82c36e4d2e43bfc733fb3c7747ca277d6b7d72bcb0d6f00a9f5112c \
-    --hash=sha256:37fd98d7bf4250d535bec24c4f5ad3dc195b22cced9650dcd35a4f8777de71e2
+django-prose-editor==0.32.0 \
+    --hash=sha256:6f648c2025800aa12737fda5f24b7230a8c40d03f5a9389149c1c77ba55381c5 \
+    --hash=sha256:b7379c7f288c9761c422a0e96c25d3974c390baad3378303645d87b5809cf0fb
     # via -r requirements/runtime.in
-django-taggit==6.1.0 \
-    --hash=sha256:ab776264bbc76cb3d7e49e1bf9054962457831bd21c3a42db9138b41956e4cf0 \
-    --hash=sha256:c4d1199e6df34125dd36db5eb0efe545b254dec3980ce5dd80e6bab3e78757c3
+django-taggit==7.0.0 \
+    --hash=sha256:191dd89528f40a6109d1922f197885f25db3cd05b4280b6ec2a1e8e790c295b8 \
+    --hash=sha256:338b7af0f3417f079a2a4346da1677a1e0d4ca0aba1b04a4e12c9e3a85450a7a
     # via -r requirements/runtime.in
 easy-thumbnails==2.10.1 \
     --hash=sha256:24462d63dd31543ef1585538b2bfefe0db96d3409bb431c70b81548fb2cfc5be \
@@ -337,9 +337,9 @@ py-svg-hush==0.3.0 \
     --hash=sha256:fa8d4c57699d2f90052226eda39ad7ebf21a52127afa07e06a9a7f535effc0ec \
     --hash=sha256:fdb6a371a8711276a89e9ebcb52e51a86590fe88c882ac443a8ca3227da3d757
     # via django-filer
-sqlparse==0.6.0 \
-    --hash=sha256:113c35c75365ab9cc9c7231d68c6428fb11c085fc8e9eb1ad659b7ddbf6cd2b9 \
-    --hash=sha256:b861c0288ce2fa56209a9a6412d2e066ac664b3873b89c26c9d8415e8e32996f
+sqlparse==0.6.1 \
+    --hash=sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f \
+    --hash=sha256:ca722573f848ff2d30e40ea30f53a104b7dea7635ea9285891263eb2c58fb6e7
     # via django
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
