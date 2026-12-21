@@ -39,9 +39,9 @@ django-js-asset==6.0a2 \
     --hash=sha256:b319dc3be211eff7326dac77e9ee3d27554b852b73bbd1688f9b4c7859a1756f \
     --hash=sha256:e7e0d5ec56504fb2bf810c390298a43dd3772e82d78639584618f73a7c7bbb2b
     # via django-prose-editor
-django-model-mixin==0.3.17 \
-    --hash=sha256:2d3713bcc697d18574ddff92f50f3c88d245d48e6a9972386a4eaba8c1550462 \
-    --hash=sha256:f5beb31e8fbe9e022293f770ec2f92fbcba1e27f92b1ead31649809d3f0d0351
+django-model-mixin==0.3.18 \
+    --hash=sha256:6d59df19ccc5b3cd674dfd3b0fc9edfaf8c0eb4c29defcca5b7070a7fc440e0b \
+    --hash=sha256:a3adf83032503bc8375bf3ccab9a61c5d3b6473e79a562a5d08a751824ba5d4c
     # via -r requirements/runtime.in
 django-modeltranslation==0.19.17 \
     --hash=sha256:13bd9cab4e4aed0bef5624c17a7da2ac8c5538f0650adbd89ce8c878cbef02fd \
