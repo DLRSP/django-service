@@ -23,9 +23,9 @@ django==5.2.20 \
     #   django-prose-editor
     #   django-taggit
     #   easy-thumbnails
-django-filer==3.6.0 \
-    --hash=sha256:455ad0abfc16772e547f67f2c97e9efd2257e2686fd8526cefd499b862527304 \
-    --hash=sha256:b441e081f0f5688d234815bd0421a1bafa10217eac31bdfe7c3ef3b092430bb3
+django-filer==3.7.0 \
+    --hash=sha256:c834bc1d0515f45b8e62db3e83216424b959167b966003024000f3dd8930307a \
+    --hash=sha256:da47e5ea49a3c8da267387dcb5585e97e77daf817234a7d57d492bb31957d5b1
     # via -r requirements/runtime.in
 django-filer-optimizer==0.4.29 \
     --hash=sha256:2c0378cd8c1a47ebe783f48f1f5e80ffff856bf6177767b4d39b0725c2f9fb61 \
