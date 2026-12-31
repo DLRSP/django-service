@@ -27,9 +27,9 @@ django-filer==3.7.0 \
     --hash=sha256:c834bc1d0515f45b8e62db3e83216424b959167b966003024000f3dd8930307a \
     --hash=sha256:da47e5ea49a3c8da267387dcb5585e97e77daf817234a7d57d492bb31957d5b1
     # via -r requirements/runtime.in
-django-filer-optimizer==0.4.29 \
-    --hash=sha256:2c0378cd8c1a47ebe783f48f1f5e80ffff856bf6177767b4d39b0725c2f9fb61 \
-    --hash=sha256:d05825dca717347f649c7bf96208bfd4dc64d47cc3a25f700cd7757757d0e1d5
+django-filer-optimizer==0.4.30 \
+    --hash=sha256:18859020de251734101aa81794a64d89fd40b8608db92c4113c3ec3b2d8dcbef \
+    --hash=sha256:f60da89c6bc06df61a23edc5a9bc77bf58123a9e82ea20404a0ac45d83563fdf
     # via -r requirements/runtime.in
 django-hashtag==0.4.11 \
     --hash=sha256:4a46d01389a250ef57836beb0919631fa794b51f598901b4b6c0a8d1359db2b4 \
